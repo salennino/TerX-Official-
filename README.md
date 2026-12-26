@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="1770.png" alt="TerX Official Logo" width="420" />
+  <img src="https://raw.githubusercontent.com/salennino/TerX-Official-/refs/heads/main/IMG_20261226_173516_906.jpg" alt="TerX Official Logo" width="420" />
   <h1>TerX Official</h1>
   <p><strong>Android System Developer &amp; Creator of Regieren AI</strong></p>
   <p>
