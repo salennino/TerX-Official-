@@ -1,35 +1,19 @@
-&lt;!-- Animated Wave Header --&gt;
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img width=&quot;100%&quot; src=&quot;https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:1f2937,100:0d1117&amp;height=140&amp;section=header&amp;text=TERX%20OFFICIAL&amp;fontSize=42&amp;fontColor=e5e7eb&amp;animation=fadeIn&amp;fontAlignY=38&quot; alt=&quot;TerX Official Header&quot; /&gt;
-&lt;/div&gt;
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://raw.githubusercontent.com/salennino/TerX-Official-/refs/heads/main/IMG_20261226_173516_906.jpg&quot; alt=&quot;TerX Official Logo&quot; width=&quot;460&quot; /&gt;
 
-  &lt;br /&gt;&lt;br /&gt;
 
-  &lt;!-- Animated Typing SVG --&gt;
-  &lt;a href=&quot;https://github.com/salennino&quot;&gt;
-    &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;duration=2800&amp;pause=900&amp;color=C9D1D9&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Ni%C3%B1o+Salen+%E2%80%94+Filipino+Software+Developer;Creator+of+Regieren+AI+v3.0+(Android+%26+Windows);Android+Root+%26+System+Optimization+Specialist;Building+Fast%2C+Clean+%26+Practical+Tools&quot; alt=&quot;Typing Animation&quot; /&gt;
-  &lt;/a&gt;
 
-  &lt;br /&gt;&lt;br /&gt;
+[Typing Animation](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino)
 
-  &lt;!-- Profile &amp; Project Badges --&gt;
-  &lt;p&gt;
-    &lt;a href=&quot;https://github.com/salennino&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/GITHUB-SALENNINO-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white&quot; alt=&quot;GitHub salennino&quot; /&gt;&lt;/a&gt;
-    &lt;a href=&quot;https://github.com/terx000&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/ARCHIVE-TERX000-222222?style=for-the-badge&amp;logo=github&amp;logoColor=white&quot; alt=&quot;GitHub terx000&quot; /&gt;&lt;/a&gt;
-    &lt;a href=&quot;https://t.me/terxofficial/1733&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/TELEGRAM-OFFICIAL%20CHANNEL-1F6FEB?style=for-the-badge&amp;logo=telegram&amp;logoColor=white&quot; alt=&quot;Telegram Channel&quot; /&gt;&lt;/a&gt;
-  &lt;/p&gt;
-  &lt;p&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/REGIEREN%20AI-V3.0%20OFFICIAL-0d1117?style=for-the-badge&quot; alt=&quot;Regieren AI v3.0&quot; /&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/ANDROID-SUPPORTED-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white&quot; alt=&quot;Android Supported&quot; /&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/WINDOWS-SUPPORTED-0078D6?style=for-the-badge&amp;logo=windows&amp;logoColor=white&quot; alt=&quot;Windows Supported&quot; /&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/OTHER%20OS-NOT%20AVAILABLE-6E7681?style=for-the-badge&quot; alt=&quot;Other OS Not Yet Available&quot; /&gt;
-  &lt;/p&gt;
-&lt;/div&gt;
+[GitHub salennino](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino)
+[](https://github.com/terx000)
+[](https://t.me/terxofficial/1733)
 
----
+
+
+
+
+
+
 
 ## About TerX Official
 
@@ -47,40 +31,26 @@ He actively publishes new projects and source releases under his [salennino GitH
 | **Previous GitHub** | [github.com/terx000](https://github.com/terx000) |
 | **Official Announcements** | [t.me/terxofficial/1733](https://t.me/terxofficial/1733) |
 
----
+
 
 ## Development Team
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;table&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-        &lt;img src=&quot;https://img.shields.io/badge/OWNER%20%26%20FOUNDER-SALEN%20NI%C3%91O-1F6FEB?style=for-the-badge&amp;logo=github&amp;logoColor=white&quot; alt=&quot;Salen Niño - Owner and Founder&quot; /&gt;
-        &lt;br /&gt;&lt;br /&gt;
-        &lt;h3&gt;&lt;a href=&quot;https://github.com/salennino&quot;&gt;&lt;mark&gt;&lt;strong&gt;SALEN NIÑO&lt;/strong&gt;&lt;/mark&gt;&lt;/a&gt;&lt;/h3&gt;
-        &lt;p&gt;&lt;strong&gt;Owner &amp;amp; Founder&lt;/strong&gt; · &lt;em&gt;TerX Official&lt;/em&gt;&lt;/p&gt;
-      &lt;/td&gt;
-      &lt;td align=&quot;center&quot; width=&quot;50%&quot;&gt;
-        &lt;img src=&quot;https://img.shields.io/badge/CO--OWNER%20%26%20PARTNER-DAPHNIE%20LIANE-8957E5?style=for-the-badge&amp;logo=sparkles&amp;logoColor=white&quot; alt=&quot;Daphnie Liane - Co-owner and Partner&quot; /&gt;
-        &lt;br /&gt;&lt;br /&gt;
-        &lt;h3&gt;&lt;mark&gt;&lt;strong&gt;DAPHNIE LIANE&lt;/strong&gt;&lt;/mark&gt;&lt;/h3&gt;
-        &lt;p&gt;&lt;strong&gt;Co-owner &amp;amp; Partner&lt;/strong&gt; · &lt;em&gt;Regieren AI&lt;/em&gt;&lt;/p&gt;
-      &lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/table&gt;
-&lt;/div&gt;
 
----
+
+| [Salen Niño](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino) |  |
+| :---: | :---: |
+| **[SALEN NIÑO](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino)** | **DAPHNIE LIANE** |
+| *Owner & Founder — TerX Official* | *Co-owner & Partner — Regieren AI* |
+
+
 
 ## Flagship Project — Regieren AI v3.0
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=16&amp;duration=3200&amp;pause=1000&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=INTELLIGENCE.+SIMPLICITY.+PRODUCTIVITY.;One+Assistant.+Multiple+AI+Capabilities.;Built+for+Coding%2C+Documents+%26+Daily+Workflows.&quot; alt=&quot;Regieren AI Tagline&quot; /&gt;
-&lt;/div&gt;
+
 
 **Regieren AI v3.0** is a modern AI assistant built for demanding tasks such as software coding, document analysis, file-based workflows, and everyday productivity. Powered by LLM APIs delivered through a publicly accessible gateway, it combines a refined dark interface with native platform integration for a smooth, distraction-free experience.
 
-- **Current Version:** `Version 3.0 — Official Release`
+- **Current Version:** Version 3.0 — Official Release
 - **Source Comparison & Changelog:** [Regieren AI Full Changelog](https://github.com/salennino/TerX-Official-/compare/FrierenAI...Regieren-Apps)
 - **Release Plan:** Free version announced for **December**, with a **paid tier** planned for **next year**.
 
@@ -88,11 +58,11 @@ He actively publishes new projects and source releases under his [salennino GitH
 
 | Operating System | Status | Notes |
 | :--- | :--- | :--- |
-| **Android** | Available | Native mobile UI, file picker, and fixed official download link |
-| **Windows** | Available | Desktop installer with single-user or all-users setup |
-| **macOS** | Not yet available | Planned for future consideration |
-| **Linux** | Not yet available | Planned for future consideration |
-| **iOS** | Not yet available | Planned for future consideration |
+| **Android** |  | Native mobile UI, file picker, and fixed official download link |
+| **Windows** |  | Desktop installer with single-user or all-users setup |
+| **macOS** |  | Planned for future consideration |
+| **Linux** |  | Planned for future consideration |
+| **iOS** |  | Planned for future consideration |
 
 ### Modes & Token Limits
 
@@ -104,54 +74,12 @@ He actively publishes new projects and source releases under his [salennino GitH
 
 ### Core Capabilities
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;AI Conversations &amp;amp; Providers&lt;/h3&gt;
-      &lt;ul&gt;
-        &lt;li&gt;AI-powered multi-turn chat interface&lt;/li&gt;
-        &lt;li&gt;&lt;strong&gt;OpenRouter&lt;/strong&gt; &amp;amp; &lt;strong&gt;Groq&lt;/strong&gt; API integrations&lt;/li&gt;
-        &lt;li&gt;Flexible model selection &amp;amp; provider configuration&lt;/li&gt;
-        &lt;li&gt;Backup provider support for reliability&lt;/li&gt;
-        &lt;li&gt;Persistent conversation history&lt;/li&gt;
-      &lt;/ul&gt;
-    &lt;/td&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;Document Handling&lt;/h3&gt;
-      &lt;ul&gt;
-        &lt;li&gt;Native Android file picker integration&lt;/li&gt;
-        &lt;li&gt;Multiple file attachments per conversation&lt;/li&gt;
-        &lt;li&gt;Supported document reading &amp;amp; analysis&lt;/li&gt;
-        &lt;li&gt;File-based AI conversations&lt;/li&gt;
-        &lt;li&gt;Generated content management&lt;/li&gt;
-      &lt;/ul&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;Export &amp;amp; Storage&lt;/h3&gt;
-      &lt;ul&gt;
-        &lt;li&gt;Export to &lt;strong&gt;TXT&lt;/strong&gt;, &lt;strong&gt;Markdown&lt;/strong&gt;, and &lt;strong&gt;HTML&lt;/strong&gt;&lt;/li&gt;
-        &lt;li&gt;Structured &lt;strong&gt;JSON&lt;/strong&gt; &amp;amp; archived &lt;strong&gt;ZIP&lt;/strong&gt; export&lt;/li&gt;
-        &lt;li&gt;Backup import &amp;amp; export utilities&lt;/li&gt;
-        &lt;li&gt;Native Android downloads integration&lt;/li&gt;
-        &lt;li&gt;Built-in downloaded file management&lt;/li&gt;
-      &lt;/ul&gt;
-    &lt;/td&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;User Experience&lt;/h3&gt;
-      &lt;ul&gt;
-        &lt;li&gt;Refined dark-mode interface&lt;/li&gt;
-        &lt;li&gt;Responsive mobile &amp;amp; desktop layout&lt;/li&gt;
-        &lt;li&gt;Animated welcome screen&lt;/li&gt;
-        &lt;li&gt;Custom application branding&lt;/li&gt;
-        &lt;li&gt;Clean typography &amp;amp; smooth navigation&lt;/li&gt;
-      &lt;/ul&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+- **AI Conversations & Providers:** Multi-turn chat interface, **OpenRouter** & **Groq** integrations, flexible model selection, provider configuration, backup provider support, and persistent conversation history.
+- **Document Handling:** Native Android file picker, multiple file attachments per conversation, supported document reading & analysis, file-based AI conversations, and generated content management.
+- **Export & Storage:** Export to **TXT**, **Markdown**, **HTML**, **JSON**, and **ZIP**, backup import & export utilities, native Android downloads integration, and downloaded file management.
+- **User Experience:** Refined dark-mode interface, responsive mobile & desktop layout, animated welcome screen, custom application branding, and clean typography.
 
----
+
 
 ## Installation & Download
 
@@ -166,9 +94,9 @@ He actively publishes new projects and source releases under his [salennino GitH
 ### Android
 
 - **Requirements (building from source):** Android SDK, JDK 21, and a Gradle-compatible environment.
-- **Official Android Download Status:** Marked **Fixed**.
+- **Official Android Download Status:** 
 
----
+
 
 ## Usage Policy & Security
 
@@ -182,7 +110,7 @@ He actively publishes new projects and source releases under his [salennino GitH
 - Keep sensitive configuration files local and out of public view.
 - Revoke any exposed credentials immediately.
 
----
+
 
 ## Android Root Modules & Earlier Work
 
@@ -195,7 +123,7 @@ Before launching Regieren AI, TerX Official gained recognition under his earlier
 | **TerX-Performance** | Gaming Tweaks | Disables thermal limits for sustained peak performance *(device temperature monitoring recommended)* |
 | **[Mio Haimiya v2.5](https://www.magiskmodule.com/mio-haimiya)** | Game Optimizer | Optimization for 400+ games, FPS lock (30–144 FPS), renderer switching (OpenGL, SkiaGL, Vulkan), VSync toggle, Adreno/Mali tuning, 7 thermal levels |
 
----
+
 
 ## Release Roadmap
 
@@ -206,9 +134,4 @@ Before launching Regieren AI, TerX Official gained recognition under his earlier
 - [ ] Paid Tier Launch *(Next Year)*
 - [ ] Expansion to Additional Operating Systems *(TBD)*
 
----
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;p&gt;&lt;strong&gt;TERX OFFICIAL&lt;/strong&gt; · &lt;em&gt;Developed by Salen Niño &amp;amp; Daphnie Liane&lt;/em&gt;&lt;/p&gt;
-  &lt;p&gt;&lt;sub&gt;Regieren AI v3.0 · Android &amp;amp; Windows&lt;/sub&gt;&lt;/p&gt;
-&lt;/div&gt;
