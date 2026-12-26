@@ -1,137 +1,140 @@
+![TerX Official](readme-header.svg)
 
+![TerX logo](https://raw.githubusercontent.com/salennino/TerX-Official-/refs/heads/main/IMG_20261226_173516_906.jpg)
 
+[![GitHub](https://img.shields.io/badge/GitHub-salennino-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/salennino)
+[![Archive](https://img.shields.io/badge/Archive-terx000-4b5563?style=for-the-badge&logo=github&logoColor=white)](https://github.com/terx000)
+[![Telegram](https://img.shields.io/badge/Telegram-terxofficial-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/terxofficial/1733)
 
+![Regieren AI v3.0 Official](https://img.shields.io/badge/REGIEREN_AI_V3.0-OFFICIAL-7c3aed?style=for-the-badge)
+![Android Supported](https://img.shields.io/badge/ANDROID-SUPPORTED-2ea043?style=for-the-badge&logo=android&logoColor=white)
+![Windows Supported](https://img.shields.io/badge/WINDOWS-SUPPORTED-1f6feb?style=for-the-badge)
+![Other OS Not Available](https://img.shields.io/badge/OTHER_OS-NOT_AVAILABLE-6b7280?style=for-the-badge)
 
-[Typing Animation](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino)
+![About TerX Official](readme-about.svg)
 
-[GitHub salennino](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino)
-[](https://github.com/terx000)
-[](https://t.me/terxofficial/1733)
-
-
-
-
-
-
-
-
-## About TerX Official
-
-**TerX Official** (real name **Niño Salen**) is a Filipino software developer and CSS student dedicated to building high-performance Android system modules and cross-platform AI productivity applications. Starting from low-level hardware tuning—charging speed control, battery longevity, thermal management, and gaming optimization—his work has evolved into full-scale AI tooling led by **Regieren AI**.
-
-He actively publishes new projects and source releases under his [salennino GitHub profile](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino), maintains earlier Android root module archives on [terx000](https://github.com/terx000), and distributes official release updates through the [TerX Official Telegram Channel](https://t.me/terxofficial/1733).
+**TerX Official** is **Niño Salen**, a Filipino software developer and CSS student from the Philippines. He specializes in **Android system optimization tools** and **cross-platform AI productivity software**.
 
 | Detail | Information |
 | :--- | :--- |
 | **Developer Name** | Niño Salen (*TerX Official*) |
 | **Location** | Philippines |
-| **Focus Areas** | Android Root Optimization, Mobile & Desktop AI Tools |
+| **Focus Areas** | Android system optimization, cross-platform AI productivity |
 | **Flagship Project** | **Regieren AI — Version 3.0** |
-| **Active GitHub** | [github.com/salennino](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino) |
+| **Active GitHub** | [github.com/salennino](https://github.com/salennino) |
 | **Previous GitHub** | [github.com/terx000](https://github.com/terx000) |
 | **Official Announcements** | [t.me/terxofficial/1733](https://t.me/terxofficial/1733) |
 
+![Development Team](readme-team.svg)
 
+![Salen Niño, Owner and Founder. Daphnie Liane, Co-owner and Partner](readme-team-cards.svg)
 
-## Development Team
+[Salen Niño on GitHub](https://github.com/salennino)
 
+![Flagship project: Regieren AI v3.0](readme-regieren.svg)
 
+**One assistant. Multiple AI capabilities.** Built for coding, documents and daily workflows.
 
-| [Salen Niño](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino) |  |
-| :---: | :---: |
-| **[SALEN NIÑO](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fsalennino)** | **DAPHNIE LIANE** |
-| *Owner & Founder — TerX Official* | *Co-owner & Partner — Regieren AI* |
+**Regieren AI v3.0** is an AI assistant built for demanding tasks like **coding**, **document analysis**, **file-based workflows**, and **everyday productivity**. It is powered by LLM APIs through a publicly accessible gateway, with a refined dark interface.
 
-
-
-## Flagship Project — Regieren AI v3.0
-
-
-
-**Regieren AI v3.0** is a modern AI assistant built for demanding tasks such as software coding, document analysis, file-based workflows, and everyday productivity. Powered by LLM APIs delivered through a publicly accessible gateway, it combines a refined dark interface with native platform integration for a smooth, distraction-free experience.
-
-- **Current Version:** Version 3.0 — Official Release
-- **Source Comparison & Changelog:** [Regieren AI Full Changelog](https://github.com/salennino/TerX-Official-/compare/FrierenAI...Regieren-Apps)
-- **Release Plan:** Free version announced for **December**, with a **paid tier** planned for **next year**.
+- 📜 **Changelog:** [Compare FrierenAI → Regieren-Apps](https://github.com/salennino/TerX-Official-/compare/FrierenAI...Regieren-Apps)
+- 📅 **Release Plan:** Free version announced for **December**; **paid tier** planned for **next year**.
 
 ### Platform Availability
 
-| Operating System | Status | Notes |
+| Platform | Status | Notes |
 | :--- | :--- | :--- |
-| **Android** |  | Native mobile UI, file picker, and fixed official download link |
-| **Windows** |  | Desktop installer with single-user or all-users setup |
-| **macOS** |  | Planned for future consideration |
-| **Linux** |  | Planned for future consideration |
-| **iOS** |  | Planned for future consideration |
+| **Android** | ![Available](https://img.shields.io/badge/Available-2ea043?style=flat-square) | Native mobile UI, file picker, fixed official download link |
+| **Windows** | ![Available](https://img.shields.io/badge/Available-2ea043?style=flat-square) | Desktop installer with single-user or all-users setup |
+| **macOS** | ![Not yet available](https://img.shields.io/badge/Not_yet_available-6b7280?style=flat-square) | — |
+| **Linux** | ![Not yet available](https://img.shields.io/badge/Not_yet_available-6b7280?style=flat-square) | — |
+| **iOS** | ![Not yet available](https://img.shields.io/badge/Not_yet_available-6b7280?style=flat-square) | — |
 
 ### Modes & Token Limits
 
-| Mode | Token Limit | Primary Purpose |
-| :--- | :--- | :--- |
-| **Regieren Chat** | `150k tokens` | Fast, lightweight everyday AI conversations using minimal tokens |
-| **Regieren Code** | `450k tokens` | Direct access to your project directory — no need to send files one by one |
-| **Regieren Image** | `100k tokens` | AI image generation *(consumes more tokens; moderate pace recommended)* |
+![Token limits: Chat 150k, Code 450k, Image 100k](readme-modes.svg)
+
+| Mode | Token Limit | Purpose |
+| :--- | :---: | :--- |
+| **Regieren Chat** | `150k tokens` | Fast, lightweight everyday conversations using minimal tokens |
+| **Regieren Code** | `450k tokens` | Direct access to your project directory without sending files one by one |
+| **Regieren Image** | `100k tokens` | AI image generation (consumes more tokens; moderate pace recommended) |
 
 ### Core Capabilities
 
-- **AI Conversations & Providers:** Multi-turn chat interface, **OpenRouter** & **Groq** integrations, flexible model selection, provider configuration, backup provider support, and persistent conversation history.
-- **Document Handling:** Native Android file picker, multiple file attachments per conversation, supported document reading & analysis, file-based AI conversations, and generated content management.
-- **Export & Storage:** Export to **TXT**, **Markdown**, **HTML**, **JSON**, and **ZIP**, backup import & export utilities, native Android downloads integration, and downloaded file management.
-- **User Experience:** Refined dark-mode interface, responsive mobile & desktop layout, animated welcome screen, custom application branding, and clean typography.
+**💬 AI Conversations & Providers**
 
+- OpenRouter and Groq integration
+- Model selection and backup provider support
+- Conversation history
 
+**📄 Document Handling**
 
-## Installation & Download
+- Android file picker and multi-file attachments
+- Document reading
+- Generated content management
 
-### Windows
+**📦 Export & Storage**
 
-1. Download the official installer package from the official release links.
-2. Extract the downloaded archive to a local folder.
-3. Run the setup executable.
-4. Choose whether to install **for yourself only** or **for all users**.
-5. Click **Install** — the Regieren AI interface opens automatically once installation completes.
+- Export to TXT, Markdown, HTML, JSON, and ZIP
+- Backup import and export
+- Native downloads
 
-### Android
+**🎨 User Experience**
 
-- **Requirements (building from source):** Android SDK, JDK 21, and a Gradle-compatible environment.
-- **Official Android Download Status:** 
+- Dark mode and responsive layout
+- Animated welcome screen
+- Custom branding
 
+![Download and install](readme-install.svg)
 
+### 🪟 Windows
 
-## Usage Policy & Security
+1. Download the official installer.
+2. Extract the downloaded archive.
+3. Run the setup file.
+4. Choose **yourself only** or **all users**.
+5. Click **Install**. The interface opens automatically.
 
-**Account & Token Policy**
-- Activity and device information are stored in the Regieren AI database.
-- Logging out or signing up again will **not** immediately reset your token usage limits.
+### 🤖 Android
 
-**API & Credential Security**
-- Always use your own API credentials when configuring providers.
-- Never commit private API keys to GitHub or any public repository.
-- Keep sensitive configuration files local and out of public view.
-- Revoke any exposed credentials immediately.
+[![Download fixed](https://img.shields.io/badge/DOWNLOAD-FIXED-2ea043?style=for-the-badge&logo=android&logoColor=white)](https://github.com/salennino/TerX-Official-/releases/download/Regieren-Apps/app-debug.apk)
 
+**Requirements when building from source:**
 
+- Android SDK
+- JDK 21
+- Gradle-compatible environment
 
-## Android Root Modules & Earlier Work
+![Usage policy and security](readme-security.svg)
 
-Before launching Regieren AI, TerX Official gained recognition under his earlier [terx000 GitHub profile](https://github.com/terx000) and the [TerX-Official Repository](https://github.com/terx000/TerX-Official) for developing charging, battery, thermal, and gaming optimization modules supporting **Magisk**, **KernelSU**, **APatch**, and **Ax Manager**.
+> **Data and token policy:** Activity and device information are stored in the database. Logging out or signing up again will **not** immediately reset token limits.
 
-| Module / Project | Focus Area | Highlights |
-| :--- | :--- | :--- |
-| **Atmosphere Battery UI** *(with John Davee)* | Battery & Charging | Wattage selection via Volume keys, temperature optimization, Surface Flinger & schedutil tuning, extended battery longevity |
-| **TerX Project Phoenix A** | Extreme Performance | Max CPU/GPU clocks, thermal throttling removal, RAM/cache cleaner, max FPS & refresh rate unlock |
-| **TerX-Performance** | Gaming Tweaks | Disables thermal limits for sustained peak performance *(device temperature monitoring recommended)* |
-| **[Mio Haimiya v2.5](https://www.magiskmodule.com/mio-haimiya)** | Game Optimizer | Optimization for 400+ games, FPS lock (30–144 FPS), renderer switching (OpenGL, SkiaGL, Vulkan), VSync toggle, Adreno/Mali tuning, 7 thermal levels |
+- Use your own personal API credentials.
+- Never commit private API keys to public repositories.
+- Keep sensitive configuration files local.
+- Revoke exposed credentials immediately.
 
+![Android root modules and earlier work](readme-modules.svg)
 
+Earlier work lives on [terx000](https://github.com/terx000) and in the [TerX-Official repository](https://github.com/terx000/TerX-Official), with modules compatible with **Magisk**, **KernelSU**, **APatch**, and **Ax Manager**.
 
-## Release Roadmap
+| Project | Highlights |
+| :--- | :--- |
+| **Atmosphere Battery UI** *(with John Davee)* | Wattage selection via Volume keys, temperature optimization, Surface Flinger & schedutil tuning, extended battery longevity |
+| **TerX Project Phoenix A** | Max CPU/GPU clocks, thermal throttling removal, RAM/cache cleaner, max FPS & refresh rate unlock |
+| **TerX-Performance** | Disables thermal limits for peak performance (temperature monitoring recommended) |
+| **[Mio Haimiya v2.5](https://www.magiskmodule.com/mio-haimiya)** | Optimization for 400+ games, FPS lock (30–144 FPS), OpenGL/SkiaGL/Vulkan renderer switching, VSync toggle, Adreno/Mali tuning, 7 thermal levels |
 
-- [x] Android Root & Battery Optimization Modules (`terx000`)
-- [x] Regieren AI v1.0 Initial Release
-- [x] Regieren AI v3.0 — **Android & Windows** Support
-- [x] Free Version Release *(December)*
-- [ ] Paid Tier Launch *(Next Year)*
-- [ ] Expansion to Additional Operating Systems *(TBD)*
+> ⚠️ **Use at your own risk:** Removing thermal limits can overheat or damage a device. Monitor temperatures and keep a backup.
 
+![Release roadmap](readme-roadmap.svg)
 
+- [x] Android root modules
+- [x] Regieren AI v1.0
+- [x] Regieren AI v3.0 for Android & Windows
+- [x] Free December release
+- [ ] Paid tier (next year)
+- [ ] Expansion to additional operating systems
+
+![TerX Official, Salen Niño and Daphnie Liane](readme-footer.svg)
